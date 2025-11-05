@@ -1,2 +1,2 @@
 # Suchithra-V
-Web Developer | Python &amp; PHP Enthusiast
+Web Development Enthusiast - passionate about creating websites
